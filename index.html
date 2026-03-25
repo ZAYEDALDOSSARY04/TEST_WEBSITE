@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Calendar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calendar-app">
+    <h1>Monthly Calendar</h1>
+
+    <section class="calendar-card" aria-label="Calendar">
+      <div class="calendar-header">
+        <button id="prevBtn" type="button" aria-label="Previous month">&#9664; Prev</button>
+        <h2 id="monthYear" aria-live="polite"></h2>
+        <button id="nextBtn" type="button" aria-label="Next month">Next &#9654;</button>
+      </div>
+
+      <table class="calendar-table">
+        <thead>
+          <tr>
+            <th scope="col">Sun</th>
+            <th scope="col">Mon</th>
+            <th scope="col">Tue</th>
+            <th scope="col">Wed</th>
+            <th scope="col">Thu</th>
+            <th class="weekend" scope="col">Fri</th>
+            <th class="weekend" scope="col">Sat</th>
+          </tr>
+        </thead>
+        <tbody id="calendarBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
